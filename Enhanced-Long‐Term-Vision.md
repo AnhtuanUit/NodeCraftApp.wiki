@@ -42,3 +42,6 @@ The long-term vision of this project is to create a collaborative educational pl
 - **Collaborative Learning Journey:** A culture of collaborative growth, where participants contribute to each other's learning, facilitated by the platform, as they strive to excel in Node.js and Express API development.
 
 This platform aims to bridge the gap between technical excellence and well-rounded professionalism, empowering both solo developers and teams with skills that enhance their careers in Node.js and Express API development, while fostering a community of growth-oriented learners. GitHub and visual tools further enhance collaboration and transparency within the Node.js and Express ecosystem.
+
+## Next: [Project Goals and Priorities](https://github.com/AnhtuanUit/NodeCraftApp/wiki/Project-Goals-and-Priorities)
+
