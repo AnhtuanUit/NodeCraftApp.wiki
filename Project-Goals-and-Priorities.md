@@ -108,3 +108,6 @@
 ## Priority 25: Accessibility Compliance
 
 - Ensure accessibility compliance following web accessibility standards (WCAG).
+
+## Next: [Project Scope](https://github.com/AnhtuanUit/NodeCraftApp/wiki/Project-Scope)
+
